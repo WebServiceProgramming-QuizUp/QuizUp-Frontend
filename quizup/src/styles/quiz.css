@@ -1,0 +1,84 @@
+.quiz-container {
+  width: 100%;
+  height: 100vh;
+  background-image: url("../assets/images/quiz_bg.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.quiz-box {
+  width: 700px;
+  background: #f4e1b5;
+  border: 6px solid #8b5a2b;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.question-area {
+  width: 80%;
+  height: 130px;
+  background: #fff3d4;
+  margin: 20px auto;
+  border-radius: 15px;
+  border: 3px solid #d9b574;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.answer-input {
+  width: 60%;
+  padding: 12px;
+  margin: 20px auto;
+  border-radius: 15px;
+  border: 2px solid #d4b68b;
+  text-align: center;
+  background: #fff6e4;
+}
+
+.btn-group {
+  margin-top: 10px;
+}
+
+.done-btn {
+  width: 120px;
+  padding: 10px;
+  margin-right: 10px;
+  background-color: #7bbb4e;
+  border: 2px solid #588e32;
+  color: white;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.giveup-btn {
+  width: 120px;
+  padding: 10px;
+  background-color: #c57934;
+  border: 2px solid #8d4e1f;
+  color: white;
+  border-radius: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.progress {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.quiz-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #5c4d3b;        
+  text-align: center;
+  margin-bottom: 25px;
+  font-family: "Georgia", serif;  
+  letter-spacing: 1px;   
+}
+
