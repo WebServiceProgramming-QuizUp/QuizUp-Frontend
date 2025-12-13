@@ -1,0 +1,136 @@
+/* =========================
+   전체 화면
+========================= */
+.scorecard-container {
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* =========================
+   보드 프레임
+========================= */
+.scorecard-frame {
+  width: min(980px, 86vw);
+  background: #f7e8c9;
+  border: 4px solid #c38a3d;
+  border-radius: 18px;
+  padding: 40px 50px 30px;   /* ⬅ 아래 여백 줄임 */
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+/* =========================
+   헤더
+========================= */
+.scorecard-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.scorecard-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #4b3d2f;
+}
+
+.scorecard-count {
+  position: absolute;
+  right: 10px;
+  top: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #4b3d2f;
+}
+
+/* =========================
+   문제 리스트
+========================= */
+.scorecard-list {
+  width: 100%;
+  margin-top: 20px;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 80px;
+  row-gap: 14px;
+
+  justify-items: center;
+}
+
+/* =========================
+   문제 한 줄 (정렬 핵심)
+========================= */
+.scorecard-row {
+  width: 100%;
+  max-width: 360px;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* 🔥 번호 폭 고정 → 줄 삐뚤어짐 해결 */
+.scorecard-row .number {
+  width: 34px;
+  text-align: right;
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+/* =========================
+   정답 / 오답 표시
+========================= */
+.circle-correct {
+  color: #d13b3b;     /* 🔥 빨강으로 복구 */
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.cross-wrong {
+  color: #d13b3b;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.wrong-text {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.correct-answer {
+  color: #d13b3b;
+  font-weight: bold;
+}
+
+/* =========================
+   BACK 버튼
+========================= */
+.back-btn {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+
+  font-size: 18px;
+  background-color: #d97b35;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}

@@ -11,18 +11,17 @@ const SignupPage = () => {
   const [password, setPassword] = useState("");
 
   const handleSignup = () => {
-    if (!name || !id || !password) {
-      alert("모든 값을 입력해주세요!");
+  if (!name) {
+    alert("이름을 입력하세요");
+    return;
+  }
 
-      localStorage.setItem("username", name);
+  // 데모용: 이름 저장
+  localStorage.setItem("username", name);
 
-      
-      return;
-    }
-
-    alert("회원가입 성공!");
-    navigate("/stage");
-  };
+  alert("회원가입 성공!");
+  navigate("/");
+};
 
   return (
     <div

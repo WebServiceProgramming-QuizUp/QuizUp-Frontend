@@ -50,29 +50,61 @@
 .stage-item {
   position: absolute;
   transform: translate(-50%, -50%);
-  cursor: pointer;
   text-align: center;
 }
 
 .stage-circle {
   width: 80px;
   height: 80px;
-  background-color: #ffe4a1;
-  border-radius: 20px;
-  border: 6px solid #d49b2f;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 40px;
-  font-weight: bold;
-  color: #a65c00;
+  border-radius: 14px;
+  border: none;
+  background: #f6dfb5;
+  box-shadow: 0 6px 0 rgba(0,0,0,0.15);
+  font-size: 34px;
+  font-weight: 800;
+  color: #7a4d1d;
+  cursor: pointer
 }
 
-/* 별 개수 */
-.stars {
-  margin-top: 5px;
-  margin-left: -8px;
-  color: #ed8907;
-  font-size: 26px;
-  font-weight: bold;
+.stage-item.locked .stage-circle {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
+
+.stars {
+  margin-top: 8px;
+  font-size: 18px;
+  pointer-events: none; /*  클릭 불가 */
+}
+
+.stars.hidden {
+  opacity: 0;          /* 0점이면 안 보이게 */
+  height: 18px;        /* 레이아웃 흔들림 방지 */
+}
+
+/* 다음 스테이지 버튼 */
+.nextstage-btn {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  background-color: #2f9e44;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #7bbb4e,
+    #a6e35a
+  );
+  border-radius: 12px;
+  transition: width 0.6s ease; /* ⭐ 부드럽게 차오름 */
+}
+
